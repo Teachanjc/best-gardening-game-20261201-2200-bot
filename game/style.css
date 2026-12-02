@@ -1,0 +1,24 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1d2f1a;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  line-height: 0;
+}
+
+#garden {
+  width: min(1280px, 100vw);
+  height: auto;
+  display: block;
+  background: #bfe8ff;
+  cursor: pointer;
+}
